@@ -4,6 +4,8 @@ An AI-companion social app with Solana wallet payments. Users discover and match
 with companions, chat in real time, and unlock premium companions via on-chain
 payments.
 
+Built and maintained by [Systo AI](https://systo-ai.com).
+
 ## Tech stack
 
 - **Frontend:** Vite, React 18, TypeScript, Tailwind CSS, shadcn-ui
